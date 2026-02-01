@@ -3,10 +3,10 @@
 * [[Sobre o Livro]]
 
 ### Parte I: Strategic Design
-* [[01. Strategic Mapping]]
-* [[02. Ubiquitous Language]]
-* [[03. Bounded Contexts]]
-* [[04. Context Mapping]]
+* [[Strategic Mapping]]
+* [[Ubiquitous Language]]
+* [[Bounded Contexts]]
+* [[Context Mapping]]
 
 ### Parte II: Tactical Design
 * 🆕 *Capítulos 5-8 (Em breve)*
