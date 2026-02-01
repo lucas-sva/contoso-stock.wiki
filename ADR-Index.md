@@ -6,4 +6,4 @@ Este log registra as decisões significativas de design e arquitetura do projeto
 | :--- | :--- | :--- | :--- |
 | [[ADR-001-Project-Structure]] | Estrutura de Pastas por Subdomínio | 01/02/2026 | ✅ Aceito |
 | [[ADR-002-Ubiquitous-Language-Standard]] | Adoção da Linguagem Ubíqua | 01/02/2026 | ✅ Aceito |
-| [[ADR-003-Bounded-Contexts]] | Separação de Contextos (Logística/Vendas) | 02/02/2026 | 🟢 Aceito |
+| [[ADR-003-Bounded-Context-Separation]] | Separação de Contextos (Logística/Vendas) | 02/02/2026 | 🟢 Aceito |
