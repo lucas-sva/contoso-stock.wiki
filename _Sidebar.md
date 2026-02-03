@@ -10,7 +10,7 @@
 
 ### Parte II: Tactical Design
 * [[Business Logic Implementation]]
-* 🆕 Value Objects & Entities
+* [[Value Objects and Entities]]
 * 🆕 Aggregates
 * 🆕 Domain Events
 
