@@ -9,7 +9,10 @@
 * [[Context Mapping]]
 
 ### Parte II: Tactical Design
-* 🆕 *Capítulos 5-8 (Em breve)*
+* [[Business Logic Implementation]]
+* 🆕 Value Objects & Entities
+* 🆕 Aggregates
+* 🆕 Domain Events
 
 ### Arquitetura & ADRs
 * [[ADR-Index]]
