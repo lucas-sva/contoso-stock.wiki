@@ -9,7 +9,7 @@ Aqui, o foco é transformar os desafios logísticos de um Diretor de Operações
 ### A Filosofia do Projeto
 Este projeto foca na **rastreabilidade**. Cada [decisão técnica](https://github.com/lucas-sva/contoso-stock/wiki/ADR-Index) e cada linha de código no Domínio tem uma origem clara em uma conversa com o especialista de domínio ou em uma necessidade estratégica mapeada.
 
-### 🗺️ A Jornada de Aprendizado
+### A Jornada de Aprendizado
 A documentação está dividida em três grandes pilares, espelhando a obra Learning Domain-Driven Design, de Vladik Khononov:
 
 1. **Estratégico (Parte I):** Onde definimos subdomínios, linguagens e as fronteiras (Bounded Contexts).
