@@ -14,8 +14,8 @@
 * 🆕 Aggregates
 * 🆕 Domain Events
 
-### Arquitetura & ADRs
+### Documentação Técnica
+* [[Arquitetura]]
 * [[ADR-Index]]
-
-### Referência Técnica
+* [[Ambiente de Desenvolvimento]]
 * [[Glossário técnico]]
