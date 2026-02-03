@@ -1,10 +1,11 @@
-# Sobre a Obra de Referência
+# Sobre a Referência Técnica
 
-Este projeto não é apenas um software, mas a materialização do meu aprendizado teórico.
+Este repositório é uma implementação viva baseada no livro **"Learning Domain-Driven Design"** de Vladik Khononov (O'Reilly).
 
-* **Título:** Learning Domain-Driven Design
-* **Subtítulo:** Aligning Software Architecture and Business Strategy
-* **Autor:** Vladik Khononov
-* **Editora:** O'Reilly Media
+### Por que esta obra?
+Vladik propõe um olhar moderno sobre o DDD, removendo o misticismo e focando no que realmente importa: **ajudar o software a sobreviver à complexidade do negócio**.
 
-Acompanhamos os 16 capítulos da obra, traduzindo conceitos de subdomínios, contextos delimitados e padrões táticos para o ecossistema .NET 10.
+### O que você encontrará aqui?
+* **Tradução Real:** Como os conceitos de *Context Mapping* ou *Aggregate* se traduzem em C# 10 puro.
+* **Evolução Gradual:** O projeto evolui capítulo a capítulo. Você pode navegar pelo histórico de commits para ver o sistema "amadurecendo" tecnicamente.
+* **Rigor Arquitetural:** Uso de ADRs (Architectural Decision Records) para documentar o "Trade-off" de cada escolha tática.
