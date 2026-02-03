@@ -9,3 +9,4 @@ Este log registra as decisões significativas de design e arquitetura do projeto
 | [[ADR-003-Bounded-Context-Separation]] | Separação de Contextos (Logística/Vendas) | 02/02/2026 | ✅ Aceito |
 | [[ADR 004 Context Mapping ACL]] | Implementação de Camada Anticorrupção | 02/02/2026 | ✅ Aceito |
 | [[ADR 005 Domain Model Pattern]] | Implementando a Lógica de Negócio | 03/02/2026 | ✅ Aceito |
+| [[ADR 006 Value Objects and Strong Typing]] | Adição de Value Objects | 03/02/2026 | ✅ Aceito |
