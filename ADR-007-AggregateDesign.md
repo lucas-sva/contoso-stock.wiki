@@ -16,3 +16,4 @@ Definimos o `StockLot` como um **Aggregate Root**. Ele detém a responsabilidade
 <spam></spam>
 * **Negativas:** 
    * A camada de aplicação deve estar preparada para tratar exceções de concorrência e, se necessário, realizar novas tentativas (retries).
+   * Introduz a necessidade de tratativa de erros complexa no AllocationService para garantir que o estado do Agregado reflita a realidade caso integrações externas falhem (Ações Compensatórias).
