@@ -1,4 +1,4 @@
-# 07. Agregados
+# Agregados
 
 No Design Tático, o Agregado é a unidade básica de alteração de dados. Ele define uma fronteira onde as regras de negócio devem ser garantidas de forma atômica.
 
