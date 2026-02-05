@@ -14,7 +14,7 @@
 * [[Aggregates]]
 * [[Domain Events]]
 
-### Parte IIT: Design Arquitetural
+### Parte III: Design Arquitetural
 * 🔜 Repositories
 * 🔜 Application Service
 * 🔜 CQRS
