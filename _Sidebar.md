@@ -2,17 +2,22 @@
 * [[Home]]
 * [[Sobre o Livro]]
 
-### Parte I: Strategic Design
+### Parte I: Design estratégico
 * [[Strategic Mapping]]
 * [[Ubiquitous Language]]
 * [[Bounded Contexts]]
 * [[Context Mapping]]
 
-### Parte II: Tactical Design
+### Parte II: Design Tático
 * [[Business Logic Implementation]]
 * [[Value Objects and Entities]]
 * [[Aggregates]]
 * [[Domain Events]]
+
+### Parte IIT: Design Arquitetural
+* 🔜 Repositories
+* 🔜 Application Service
+* 🔜 CQRS
 
 ### Documentação Técnica
 * [[Arquitetura]]
