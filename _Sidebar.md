@@ -12,7 +12,7 @@
 * [[Business Logic Implementation]]
 * [[Value Objects and Entities]]
 * [[Aggregates]]
-* 🆕 Domain Events
+* [[Domain Events]]
 
 ### Documentação Técnica
 * [[Arquitetura]]
