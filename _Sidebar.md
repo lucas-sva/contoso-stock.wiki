@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Sobre o Livro]]
 
-### Parte I: Design estratégico
+### Parte I: Análise estratégico
 * [[Strategic Mapping]]
 * [[Ubiquitous Language]]
 * [[Bounded Contexts]]
