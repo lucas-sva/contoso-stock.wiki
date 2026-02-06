@@ -10,6 +10,6 @@ Este log registra as decisões significativas de design e arquitetura do projeto
 | [[ADR 004 Context Mapping ACL]] | Implementação de Camada Anticorrupção | 02/02/2026 | ✅ Aceito |
 | [[ADR 005 Domain Model Pattern]] | Implementando a Lógica de Negócio | 03/02/2026 | ✅ Aceito |
 | [[ADR 006 Value Objects and Strong Typing]] | Adição de Value Objects | 03/02/2026 | ✅ Aceito |
-| [[ADR 007 AggregateDesign]] | Definição do aggregate root | 04/02/2026 | ✅ Aceito |
-| [[ADR 008 Domain Events]] | Adotando o padrão Domain Event | 05/02/2026 | ✅ Aceito |
-
+| [[ADR 007 AggregateDesign]] | Modelando consistência com Aggregate Root | 04/02/2026 | ✅ Aceito |
+| [[ADR 008 Domain Events]] | Modelando o tempo com Domain Events | 05/02/2026 | ✅ Aceito |
+| [[ADR 009 Repositories]] | Adotando o padrão Repository | 06/02/2026 | ✅ Aceito |
