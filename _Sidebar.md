@@ -15,7 +15,7 @@
 * [[Domain Events]]
 
 ### Parte III: Design Arquitetural
-* 🔜 Repositories
+* [[Repositories]]
 * 🔜 Application Service
 * 🔜 CQRS
 
