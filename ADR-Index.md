@@ -13,3 +13,4 @@ Este log registra as decisões significativas de design e arquitetura do projeto
 | [[ADR 007 AggregateDesign]] | Modelando consistência com Aggregate Root | 04/02/2026 | ✅ Aceito |
 | [[ADR 008 Domain Events]] | Modelando o tempo com Domain Events | 05/02/2026 | ✅ Aceito |
 | [[ADR 009 Repositories]] | Adotando o padrão Repository | 06/02/2026 | ✅ Aceito |
+| [[ADR 010 Application Service]] | Criando a App Layer e o Unit of Work | 08/02/2026 | ✅ Aceito |
