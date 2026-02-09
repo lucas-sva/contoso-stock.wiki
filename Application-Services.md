@@ -11,3 +11,11 @@ Como mostrado no cap 10 do livro, a Camada de Aplicação (App Layer) atua como 
 ## Fluxo de Controle
 
 `API (Controller)` -> `Application Service (Handler)` -> `Domain Model` -> `Infrastructure (Persistência)`
+
+## Estrutura de Diretórios (Vertical Slices)
+Adotamos o padrão de "Fatias Verticais" para os Casos de Uso. Em vez de separar por tipo técnico (uma pasta só para Interfaces, outra só para DTOs), agrupamos tudo o que é necessário para uma funcionalidade existir em uma única pasta.
+
+Exemplo: `UseCases/ReserveStock/` contém:
+* `ReserveStockCommand.cs` (Input)
+* `ReserveStockHandler.cs` (Lógica)
+* `ReserveStockResult.cs` (Output)
