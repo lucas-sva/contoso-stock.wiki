@@ -17,7 +17,7 @@
 ### Parte III: Design Arquitetural
 * [[Repositories]]
 * [[Application Services]]
-* 🔜 CQRS
+* [[CQRS]]
 
 ### Documentação Técnica
 * [[Arquitetura]]
