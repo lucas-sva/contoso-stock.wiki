@@ -20,6 +20,11 @@
 * [[Application Services]]
 * [[CQRS]]
 
+### Parte IV: Contexto e Dados
+* [[Event Sourcing]]
+* [[Microsservices]]
+* [[Data Mesh]]
+
 ### Documentação Técnica
 * [[Arquitetura]]
 * [[ADR-Index]]
