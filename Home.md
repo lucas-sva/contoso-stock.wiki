@@ -1,24 +1,62 @@
-# Contoso Stock: Do Negócio ao Código
+# Contoso Stock: A Prática do "Learning Domain-Driven Design"
 
-Bem-vindo ao laboratório de engenharia da **Contoso Stock**. Este projeto não é apenas um repositório de código, mas uma aplicação prática de **Arquitetura Orientada a Domínio (DDD)**.
+Este projeto tem um propósito único e explícito: **materializar, capítulo a capítulo**, o conhecimento adquirido na obra seminal **"Learning Domain-Driven Design"**, de Vladik Khononov.
 
-Aqui, o foco é transformar os desafios logísticos de um Diretor de Operações fictício em um sistema resiliente, escalável e, acima de tudo, **fiel ao negócio**.
+Não se trata apenas de um sistema de logística. É um **diário de bordo técnico** onde a teoria de DDD colide com a realidade de problemas de negócio complexos.
 
-<br />
+<br></br>
 
-### A Filosofia do Projeto
-Este projeto foca na **rastreabilidade**. Cada [decisão técnica](https://github.com/lucas-sva/contoso-stock/wiki/ADR-Index) e cada linha de código no Domínio tem uma origem clara em uma conversa com o especialista de domínio ou em uma necessidade estratégica mapeada.
+## A Dinâmica do Projeto: Teoria vs. Realidade
 
-### A Jornada de Aprendizado
-A documentação está dividida em três grandes pilares, espelhando a obra Learning Domain-Driven Design, de Vladik Khononov:
+Para garantir que o aprendizado não seja apenas teórico, adotamos uma metodologia baseada em **simulação de cenário real**. O desenvolvimento segue um ciclo rigoroso:
 
-1. **Estratégico (Parte I):** Onde definimos subdomínios, linguagens e as fronteiras (Bounded Contexts).
-2. **Tático (Parte II):** Onde implementamos lógica rica, combatemos modelos anêmicos e garantimos a consistência.
-3. **Arquitetural (Parte III):** Onde definimos como o sistema se comporta (Comunicação, Persistência e Integração).
+1. **O Estudo (Teoria):** Leitura de um capítulo específico do livro (ex: *Aggregates*, *CQRS*).
+2. **O Desafio (O Especialista Fictício):** Um "Diretor de Operações" fictício apresenta uma **dor de negócio** ou um gargalo operacional que só pode ser resolvido com os conceitos daquele capítulo.
+3. **A Solução (Prática):** A implementação da arquitetura ou padrão de design para resolver o problema, gerando código, testes e documentação (ADRs).
 
-<br />
+```mermaid
+graph LR
+    A[📖 Leitura do Cap. Vladik] --> B[ Briefing do Especialista]
+    B --> C[ Implementação]
+    C --> D[ Código & Documentação]
 
-### Navegação Rápida
-* Entenda o [[Strategic Mapping]] da Contoso Stock.
-* Explore as [[ADR-Index]].
-* Confira o [[Ambiente de Desenvolvimento]].
+```
+
+<br></br>
+
+## A Jornada: Capítulo a Capítulo
+
+A evolução do código reflete a estrutura do livro. Você pode navegar pela documentação seguindo a mesma ordem de leitura:
+
+### **Parte I: Design Estratégico (O "Porquê")**
+
+*Focada em entender o problema antes de escrever código.*
+
+* **Strategic Mapping** (Cap 1): Definindo o que é Core, Suporte e Genérico.
+* **Linguagem Ubíqua** (Cap 2): O glossário vivo do negócio.
+* **Context Mapping** (Cap 4): Como os módulos conversam e se protegem.
+
+### **Parte II: Design Tático (O "Como")**
+
+*Focada em construir um modelo de domínio rico e seguro.*
+
+* **Value Objects & Entities** (Cap 5-6): Combatendo a anemia do modelo.
+* **Agregados** (Cap 7): Garantindo consistência transacional forte.
+* **Domain Events** (Cap 8): Desacoplando efeitos colaterais.
+
+### **Parte III: Design Arquitetural (A Estrutura)**
+
+*Focada em conectar o domínio ao mundo real.*
+
+* **Repositories** (Cap 9): Isolando o domínio do banco de dados.
+* **Application Services** (Cap 10): Orquestração e Unit of Work.
+* **CQRS** (Cap 11): Segregação de Leitura e Escrita para performance.
+
+<br></br>
+
+## Navegação Rápida
+
+* **Entenda as Decisões:** Leia os [[Briefings do Negócio]] (Decisões de Design) para ver os problemas que o especialista trouxe.
+* **Veja as Escolhas Técnicas:** Consulte o [[ADR-Index]] (Architecture Decision Records).
+* **Prepare seu Ambiente:** Configure o [[Ambiente de Desenvolvimento]] com Docker e DevContainers.
+* **Dicionário:** Consulte o [[Glossário Técnico]] para entender os termos da Linguagem Ubíqua.
