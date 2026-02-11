@@ -77,3 +77,22 @@ Separamos a aplicação em duas pilhas:
 
 * **Escrita (Command):** Continua segura e rigorosa com EF Core.
 * **Leitura (Query):** Agora usa **Dapper** com SQL puro no PostgreSQL, projetando dados direto para a tela sem overhead. Performance aumentou drasticamente.
+
+<br></br>
+
+## Fase 4: A Necessidade de Auditoria Total
+
+### Capítulo 12: O Mistério do Estoque Fantasma
+**O Problema:**
+> *"Tivemos um incidente de segurança. Um lote de produtos de alto valor sumiu do sistema (saldo zero). O log de auditoria tradicional diz apenas 'Atualizado por João'. Mas o João diz que apenas moveu o lote de lugar. Não sabemos se foi roubo, erro de sistema ou falha operacional. Precisamos saber EXATAMENTE o que aconteceu, passo a passo, como um replay de vídeo."*
+
+**A Solução (Event Sourcing):**
+Decidimos parar de sobrescrever dados.
+A partir de agora, o banco de dados será um **Livro Razão (Ledger)** imutável.
+* Em vez de salvar: `Lote { Qty: 0 }`
+* Salvaremos:
+    1. `LoteCriado { Qty: 100 }`
+    2. `VendaRealizada { Qty: -20 }`
+    3. `AjusteInventario { Qty: -80, Motivo: "Avaria" }`
+
+Isso permite reconstruir o estado e auditar cada milímetro da operação.
