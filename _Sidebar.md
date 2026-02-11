@@ -1,6 +1,7 @@
 ### 📖 O Projeto
 * [[Home]]
 * [[Sobre o Livro]]
+* [[Briefings do Negócio]]
 
 ### Parte I: Design estratégico
 * [[Strategic Mapping]]
