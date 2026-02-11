@@ -16,7 +16,7 @@ Para garantir que o aprendizado não seja apenas teórico, adotamos uma metodolo
 
 ```mermaid
 graph LR
-    A[📖 Leitura do Cap. Vladik] --> B[ Briefing do Especialista]
+    A[Leitura do Cap. Vladik] --> B[ Briefing do Especialista]
     B --> C[ Implementação]
     C --> D[ Código & Documentação]
 
@@ -35,6 +35,8 @@ A evolução do código reflete a estrutura do livro. Você pode navegar pela do
 * **Linguagem Ubíqua** (Cap 2): O glossário vivo do negócio.
 * **Context Mapping** (Cap 4): Como os módulos conversam e se protegem.
 
+<br></br>
+
 ### **Parte II: Design Tático (O "Como")**
 
 *Focada em construir um modelo de domínio rico e seguro.*
@@ -43,6 +45,8 @@ A evolução do código reflete a estrutura do livro. Você pode navegar pela do
 * **Agregados** (Cap 7): Garantindo consistência transacional forte.
 * **Domain Events** (Cap 8): Desacoplando efeitos colaterais.
 
+<br></br>
+
 ### **Parte III: Design Arquitetural (A Estrutura)**
 
 *Focada em conectar o domínio ao mundo real.*
@@ -50,6 +54,16 @@ A evolução do código reflete a estrutura do livro. Você pode navegar pela do
 * **Repositories** (Cap 9): Isolando o domínio do banco de dados.
 * **Application Services** (Cap 10): Orquestração e Unit of Work.
 * **CQRS** (Cap 11): Segregação de Leitura e Escrita para performance.
+
+<br></br>
+
+### **Parte IV: Contexto e Dados (A Evolução)**
+
+*Focada em arquitetura distribuída e persistência baseada em fatos.*
+
+* **Event Sourcing** (Cap 12): Persistência baseada em histórico imutável.
+* **Microsserviços** (Cap 13): Desacoplamento físico dos Bounded Contexts.
+* **Data Mesh** (Cap 14): Tratamento de dados analíticos e projeções.
 
 <br></br>
 
