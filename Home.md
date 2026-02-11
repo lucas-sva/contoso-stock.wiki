@@ -4,7 +4,6 @@ Este projeto tem um propósito único e explícito: **materializar, capítulo a 
 
 Não se trata apenas de um sistema de logística. É um **diário de bordo técnico** onde a teoria de DDD colide com a realidade de problemas de negócio complexos.
 
-<br></br>
 
 ## A Dinâmica do Projeto: Teoria vs. Realidade
 
@@ -22,7 +21,6 @@ graph LR
 
 ```
 
-<br></br>
 
 ## A Jornada: Capítulo a Capítulo
 
