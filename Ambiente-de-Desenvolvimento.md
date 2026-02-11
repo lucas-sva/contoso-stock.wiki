@@ -3,7 +3,7 @@
 Para garantir a reprodutibilidade ("Na minha máquina roda"), utilizamos **Dev Containers**.
 
 ## Stack Tecnológica
-* **Runtime:** .NET 10 (Preview/RC)
+* **Runtime:** .NET 10 (LTS)
 * **Banco de Dados:** PostgreSQL 15 (Containerizado)
 * **IDE Suportada:** VS Code, Rider ou Visual Studio com suporte a container.
 
