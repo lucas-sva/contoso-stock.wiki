@@ -17,6 +17,6 @@ Este log registra as decisões significativas de design e arquitetura do projeto
 | [[ADR 011 CQRS]] | Adoção de CQRS | 10/02/2026 | ✅ Aceito |
 | [[ADR 012 Event Sourcing]] | Adoção de Event Sourcing para Persistência do Core | 11/02/2026 | ✅ Aceito |
 | [[ADR 013 DistributionCenter and RAO]] | Mudança no DistributionCenter e reestruturação da RAO | 13/02/2026 | ✅ Aceito |
-
+| [[ADR 014 Even-Driven pattern]] | Adoção de Mensageria Assíncrona (RabbitMQ) e Outbox Pattern | 13/02/2026 | ✅ Aceito |
 
 
