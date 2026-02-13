@@ -16,5 +16,7 @@ Este log registra as decisões significativas de design e arquitetura do projeto
 | [[ADR 010 Application Service]] | Criando a App Layer e o Unit of Work | 08/02/2026 | ✅ Aceito |
 | [[ADR 011 CQRS]] | Adoção de CQRS | 10/02/2026 | ✅ Aceito |
 | [[ADR 012 Event Sourcing]] | Adoção de Event Sourcing para Persistência do Core | 11/02/2026 | ✅ Aceito |
+| [[ADR 013 DistributionCenter and RAO]] | Mudança no DistributionCenter e reestruturação da RAO | 13/02/2026 | ✅ Aceito |
+
 
 
