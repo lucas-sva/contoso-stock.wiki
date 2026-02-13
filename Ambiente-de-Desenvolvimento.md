@@ -37,3 +37,22 @@ Ao rodar o ambiente, o Dev Container expõe (forwarding) as seguintes portas par
 ```bash
 # Inicia a API REST na porta 5000
 dotnet run --project src/ContosoStock.Api
+```
+
+### 2. Rodar a Suíte de Testes
+
+```bash
+# Executa testes unitários (Domínio) e testes de integração com banco real em memória/Testcontainers
+dotnet test
+
+```
+
+### 3. Reset do Ambiente (Troubleshooting)
+
+Se o banco de dados local ou as filas do RabbitMQ ficarem com dados corrompidos durante os testes, você pode recriar os serviços de infraestrutura pelo terminal da sua máquina real (fora do dev container):
+
+```bash
+docker-compose down -v  # O parâmetro -v deleta os volumes (perde os dados)
+docker-compose up -d    # Sobe tudo limpo novamente
+
+```
