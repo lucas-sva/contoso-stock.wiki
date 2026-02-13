@@ -96,3 +96,20 @@ A partir de agora, o banco de dados será um **Livro Razão (Ledger)** imutável
     3. `AjusteInventario { Qty: -80, Motivo: "Avaria" }`
 
 Isso permite reconstruir o estado e auditar cada milímetro da operação.
+
+<br></br>
+
+## Fase 5: Integração e Escala (O Mundo Distribuído)
+
+### Capítulo 13: O Silêncio do Fulfillment
+
+**O Problema:**
+
+> *"A RAO está funcionando perfeitamente! Mas temos um problema crítico na operação. Quando a reserva do lote é confirmada, o sistema de Vendas (Sales) não fica sabendo. O cliente fica olhando para a tela de 'Processando Pedido' indefinidamente. A equipe tentou fazer o Fulfillment chamar a API de Vendas diretamente (HTTP), mas na Black Friday, a API de Vendas ficou lenta e acabou derrubando o Fulfillment junto. Precisamos que o Fulfillment avise a empresa inteira sobre a reserva, mas sem depender de ninguém estar online."*
+
+**A Solução (Microsserviços e Mensageria Assíncrona):**
+Abandonamos a orquestração centralizada (RPC/HTTP) em favor de uma **Coreografia Reativa**.
+
+* Introduzimos o **RabbitMQ** como nosso Message Broker.
+* Criamos o conceito de **Integration Events** (Eventos de Integração), que são os contratos públicos do sistema. O Fulfillment agora apenas "grita" no RabbitMQ: *"Lote Reservado!"*.
+* Para garantir que nenhuma mensagem seja perdida se a rede falhar logo após salvarmos no banco, implementamos o **Outbox Pattern**. O evento de integração é salvo na mesma transação do banco de dados e um processo em background (Relay) garante a entrega para o RabbitMQ.
